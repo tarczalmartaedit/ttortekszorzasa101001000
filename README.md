@@ -1,0 +1,1 @@
+# ttortekszorzasa101001000
